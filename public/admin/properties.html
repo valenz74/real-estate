@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propiedades - Admin Horizonte</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="admin-body" data-page="properties">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="logo" style="margin-bottom:2rem;">🏠 Horizonte Admin</div>
+      <nav class="admin-nav">
+        <a href="/admin/dashboard.html">📊 Dashboard</a>
+        <a href="/admin/properties.html" class="active">🏗️ Propiedades</a>
+        <a href="/admin/property-form.html">➕ Nueva Propiedad</a>
+        <a href="/">🌐 Ver sitio</a>
+        <a href="#" onclick="handleLogout()" style="margin-top:1rem; color:var(--accent);">🚪 Cerrar sesión</a>
+      </nav>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-header">
+        <h1>Propiedades</h1>
+        <a href="/admin/property-form.html" class="btn btn-primary">+ Nueva Propiedad</a>
+      </div>
+
+      <div class="admin-card">
+        <div class="admin-card-body" style="overflow-x:auto;">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Imagen</th>
+                <th>Título</th>
+                <th>Precio</th>
+                <th>Tipo</th>
+                <th>Área</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="propertiesTableBody">
+              <tr><td colspan="7" style="text-align:center; padding:2rem;">Cargando...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

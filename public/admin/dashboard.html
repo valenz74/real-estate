@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Admin Horizonte</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="admin-body" data-page="dashboard">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="logo" style="margin-bottom:2rem;">🏠 Horizonte Admin</div>
+      <nav class="admin-nav">
+        <a href="/admin/dashboard.html" class="active">📊 Dashboard</a>
+        <a href="/admin/properties.html">🏗️ Propiedades</a>
+        <a href="/admin/property-form.html">➕ Nueva Propiedad</a>
+        <a href="/">🌐 Ver sitio</a>
+        <a href="#" onclick="handleLogout()" style="margin-top:1rem; color:var(--accent);">🚪 Cerrar sesión</a>
+      </nav>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-header">
+        <h1>Dashboard</h1>
+        <span style="color:var(--text-light);">Panel de Administración</span>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:1.5rem;">
+        <div class="admin-card">
+          <div class="admin-card-header">Total Propiedades</div>
+          <div class="admin-card-body" style="text-align:center;">
+            <span style="font-size:3rem; font-weight:800; color:var(--primary);" id="propsCount">--</span>
+          </div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header">Mensajes Recibidos</div>
+          <div class="admin-card-body" style="text-align:center;">
+            <span style="font-size:3rem; font-weight:800; color:var(--accent);" id="msgsCount">--</span>
+          </div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header">Estado del sistema</div>
+          <div class="admin-card-body" style="text-align:center;">
+            <span style="font-size:1rem; color:var(--text-light);">✅ En línea</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="admin-card" style="margin-top:2rem;">
+        <div class="admin-card-header">Acciones rápidas</div>
+        <div class="admin-card-body" style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="/admin/properties.html" class="btn btn-outline">Gestionar propiedades</a>
+          <a href="/admin/property-form.html" class="btn btn-primary">Nueva propiedad</a>
+          <a href="/" class="btn btn-outline">Ver sitio público</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
